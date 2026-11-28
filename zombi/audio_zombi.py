@@ -10,6 +10,9 @@ modo = sys.argv[1]
 if modo == "descargar":
     r = requests.get(f"https://api.elevenlabs.io/v1/history/{sys.argv[2]}/audio", headers=H, timeout=120)
     out = sys.argv[3]
+elif modo == "url":
+    r = requests.get(sys.argv[2], timeout=120)
+    out = sys.argv[3]
 elif modo == "generar":
     parte = sys.argv[2]
     out = f"zombi/audio/{parte}.mp3"

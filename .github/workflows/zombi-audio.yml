@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
     inputs:
       modo:
-        description: "descargar (gratis) o generar (gasta creditos)"
+        description: "descargar o url (gratis) | generar (gasta creditos)"
         required: true
         default: descargar
       valor:
