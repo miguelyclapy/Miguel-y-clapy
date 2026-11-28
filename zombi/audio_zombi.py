@@ -4,7 +4,7 @@
 import os, sys, requests
 KEY = os.environ["ELEVENLABS_API_KEY"]
 H = {"xi-api-key": KEY}
-VOZ = "4Y9UUigvJkfz1nT3iTlC"  # Edgardo Narracion Profesional
+VOZ = "qRUgOhnxGASxirG4fKjv"  # David C - Viral Storytelling
 os.makedirs("zombi/audio", exist_ok=True)
 modo = sys.argv[1]
 if modo == "descargar":
