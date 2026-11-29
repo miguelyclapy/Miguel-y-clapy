@@ -21,3 +21,4 @@
 0021_tienda-de-stickers.json
 0022_cuidado-de-mascotas.json
 0023_tres-leches-por-rebanada.json
+0024_diseno-de-logos.json
