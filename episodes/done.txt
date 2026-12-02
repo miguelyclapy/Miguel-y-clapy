@@ -24,3 +24,4 @@
 0024_diseno-de-logos.json
 0025_despensa-a-domicilio.json
 0026_kits-de-skincare.json
+0027_renta-de-disfraces.json
