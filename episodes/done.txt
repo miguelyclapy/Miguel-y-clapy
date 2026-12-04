@@ -26,3 +26,4 @@
 0026_kits-de-skincare.json
 0027_renta-de-disfraces.json
 0028_galletas-decoradas.json
+0029_reparacion-de-celulares.json
